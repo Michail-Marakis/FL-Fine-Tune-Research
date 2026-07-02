@@ -1,4 +1,4 @@
-# Federated Learning Performance Analysis (Flower + PyTorch)
+# Federated Learning Performance Analysis   
 
 This project implements and analyzes a Federated Learning system using the **Flower Framework** and **PyTorch**, comparing Full Fine-Tuning (NoLoRA) and Low-Rank Adaptation (LoRA) under both Local and Distributed settings.
 
