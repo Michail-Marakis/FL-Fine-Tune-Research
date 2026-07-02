@@ -198,7 +198,7 @@ Quantum Federated Learning extends traditional federated learning by integrating
 
 For more detailed theoretical background, experimental results, and extended analysis, see:
 
-`[presentation.pdf](https://github.com/Michail-Marakis/Performance-Analysis-Complex-Networked-Systems/blob/main/presentation.pdf)`
+[`presentation.pdf`](https://github.com/Michail-Marakis/Performance-Analysis-Complex-Networked-Systems/blob/main/presentation.pdf)
 
 (Contains full Queueing theory, Little's Law, QFL discussion, and detailed experimental results)
 
