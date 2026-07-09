@@ -60,7 +60,7 @@ The `nolora/example_results/` directory contains a demonstration of the results 
 
 ---
 
-## Full Fine-Tuning vs LoRA
+## Full Fine-Tuning vs LoRA Fine-Tuning
 
 ### Full Fine-Tuning
 
@@ -75,7 +75,7 @@ Cons:
 - High memory usage
 - Slower training
 
-### LoRA (Low-Rank Adaptation)
+### LoRA (Low-Rank Adaptation) Fine-Tuning
 
 W = W₀ + BA
 
