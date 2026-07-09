@@ -60,9 +60,9 @@ The `nolora/example_results/` directory contains a demonstration of the results 
 
 ---
 
-## NoLoRA vs LoRA
+## Full Fine-Tuning vs LoRA
 
-### NoLoRA (Full Fine-Tuning)
+### Full Fine-Tuning
 
 - All model parameters are trained
 
