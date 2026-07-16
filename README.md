@@ -4,17 +4,6 @@ This project implements and analyzes a Federated Learning system using the **Flo
 
 ---
 
-## Federated Learning Workflow
-
-1. Initialize global model
-2. Distribute weights to clients
-3. Local training on each client
-4. Send updates back to server
-5. Apply FedAvg aggregation
-6. Repeat for multiple rounds
-
----
-
 ## Code Structure
 
 ```text
@@ -57,6 +46,17 @@ The **Rotten Tomatoes** sentiment analysis dataset is stored in the `data/` dire
 ### Results
 
 The `nolora/example_results/` directory contains a demonstration of the results obtained using the selected hyperparameters.
+
+---
+
+## Federated Learning Workflow
+
+1. Initialize global model
+2. Distribute weights to clients
+3. Local training on each client
+4. Send updates back to server
+5. Apply FedAvg aggregation
+6. Repeat for multiple rounds
 
 ---
 
