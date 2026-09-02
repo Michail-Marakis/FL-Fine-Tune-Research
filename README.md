@@ -115,8 +115,8 @@ Goal:
 - Clients: 2  
 - num-partitions: 2  
 - batch size: 8 (reduced due to hardware limitations)  
-- Server: GTX 1650 (4GB VRAM)  
-- Clients: RTX 4060 (8GB VRAM)  
+- Server: GTX 1650 (4GB VRAM) located in Markopoulo, Athens 
+- Clients: RTX 4060 (8GB VRAM) located in Zografou, Athens 
 - Communication: ngrok tunnel  
 
 Goal:
