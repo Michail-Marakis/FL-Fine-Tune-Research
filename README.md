@@ -1,6 +1,9 @@
-# Federated Learning Performance Analysis   
+# Federated Learning Performance Analysis
 
-This project implements and analyzes a Federated Learning system using the **Flower Framework** and **PyTorch**, comparing Full Fine-Tuning (NoLoRA) and Low-Rank Adaptation (LoRA) under both Local and Distributed settings.
+This research project investigates the performance and efficiency of model fine-tuning in Federated Learning environments. Using the **Flower Framework** and **PyTorch**, it implements and experimentally evaluates Full Fine-Tuning (NoLoRA) and Low-Rank Adaptation (LoRA) under both local and distributed settings, exploring the trade-offs between model performance, computational efficiency, and communication overhead.
+
+The research is conducted at the **Department of Informatics, Athens University of Economics and Business (AUEB)**, under the supervision of **Ioannis Papageorgiou (PhD Candidate)** and the academic guidance of **Prof. Iordanis Koutsopoulos**.
+
 
 ---
 
